@@ -1,5 +1,491 @@
 # Changelog
 
+
+## 2026-12-14
+
+- **Data Liberation migration guides**
+  - url status: None -> 200
+- **HelpHub article feedback ('Was this article helpful?')**
+  - url status: None -> 200
+- **HelpHub articles (WordPress user documentation)**
+  - url status: None -> 200
+- **HelpHub landing and section pages**
+  - url status: None -> 200
+- **HelpHub media library**
+  - url status: None -> 200
+- **Rosetta locale HelpHub copies**
+  - url status: None -> 200
+- **Support forums (knowledge source)**
+  - url status: None -> 200
+- **Advanced Administration Handbook**
+  - url status: None -> 200
+- **Block Editor Handbook**
+  - url status: None -> 200
+- **Coding Standards Handbook**
+  - url status: None -> 200
+- **Common APIs Handbook**
+  - url status: None -> 200
+- **Dashicons reference**
+  - url status: None -> 200
+- **DevHub home, Code Reference landing and resource pages**
+  - url status: None -> 200
+- **Openverse developer documentation**
+  - url status: None -> 200
+- **Playground Handbook**
+  - url status: None -> 200
+- **Plugin Handbook**
+  - url status: None -> 200
+- **REST API Handbook**
+  - url status: None -> 200
+- **Secure Custom Fields Handbook**
+  - url status: None -> 200
+- **Theme Handbook**
+  - url status: None -> 200
+- **WordPress Developer Blog**
+  - url status: None -> 200
+- **WP-CLI Commands reference**
+  - url status: None -> 200
+- **Code Reference: classes**
+  - url status: None -> 200
+- **Code Reference: explanations ('More information')**
+  - url status: None -> 200
+- **Code Reference: functions**
+  - url status: None -> 200
+- **Code Reference: hooks**
+  - url status: None -> 200
+- **Code Reference: methods**
+  - url status: None -> 200
+- **Code Reference: since, package and source-file archives**
+  - url status: None -> 200
+- **Code Reference: user contributed notes**
+  - url status: None -> 200
+- **Gutenberg Storybook (component reference)**
+  - url status: None -> 200
+- **Contributor Handbook (make.wordpress.org/handbook)**
+  - url status: None -> 200
+- **Documentation Style Guide**
+  - url status: None -> 200
+- **Make Accessibility team handbook**
+  - url status: None -> 200
+- **Make AI team handbook**
+  - url status: None -> 200
+- **Make Community team handbooks (9 handbooks)**
+  - url status: None -> 200
+- **Make Core team handbook**
+  - url status: None -> 200
+- **Make Design team handbook**
+  - url status: None -> 200
+- **Make Documentation team handbook**
+  - url status: None -> 200
+- **Make Hosting team handbook**
+  - url status: None -> 200
+- **Make Marketing team handbook**
+  - url status: None -> 200
+- **Make Media Corps handbook**
+  - url status: None -> 200
+- **Make Meta team handbook**
+  - url status: None -> 200
+- **Make Mobile team handbook**
+  - url status: None -> 200
+- **Make Openverse team handbook**
+  - url status: None -> 200
+- **Make Performance team handbook**
+  - url status: None -> 200
+- **Make Photos team handbook**
+  - url status: None -> 200
+- **Make Plugins team handbook**
+  - url status: None -> 200
+- **Make Polyglots team handbook**
+  - url status: None -> 200
+- **Make Program team handbook**
+  - url status: None -> 200
+- **Make sites with empty handbooks (chat, playground, project, tide, updates)**
+  - url status: None -> 200
+- **Make Support team handbook**
+  - url status: None -> 200
+- **Make Sustainability team handbook**
+  - url status: None -> 200
+- **Make team site pages outside the handbooks**
+  - url status: None -> 200
+- **Make Test team handbook**
+  - url status: None -> 200
+- **Make Themes team handbook**
+  - url status: None -> 200
+- **Make Training team handbook**
+  - url status: None -> 200
+- **Make WordPress contributor onboarding (Find your team)**
+  - url status: None -> 200
+- **Make WordPress.tv team handbook**
+  - url status: None -> 200
+- **Rosetta locale team handbooks**
+  - url status: None -> 200
+- **WP-CLI Handbook**
+  - url status: None -> 200
+- **Learn WordPress activity kits (activity library)**
+  - url status: None -> 200
+- **Learn WordPress courses**
+  - url status: None -> 200
+- **Learn WordPress lesson plans**
+  - url status: None -> 200
+- **Learn WordPress lessons**
+  - url status: None -> 200
+- **Learn WordPress online workshops (events)**
+  - url status: None -> 200
+- **Learn WordPress tutorials (video workshops)**
+  - url status: None -> 200
+- **WordPress.tv video library**
+  - url status: None -> 200
+- **'What's new in Gutenberg' release posts**
+  - url status: None -> 200
+- **Core dev notes (make.wordpress.org/core)**
+  - url status: None -> 200
+- **Core release Field Guides**
+  - url status: None -> 200
+- **Core release pages on make/core (per-version hubs)**
+  - url status: None -> 200
+- **Release archive and per-version release pages**
+  - url status: None -> 200
+- **WordPress News release announcements**
+  - url status: None -> 200
+- **WordPress version pages (HelpHub)**
+  - url status: None -> 200
+- **Pattern Directory about and guidelines**
+  - url status: None -> 200
+- **Photo Directory guidelines and FAQ**
+  - url status: None -> 200
+- **Plugin Directory developer information**
+  - url status: None -> 200
+- **Plugin Directory guidelines**
+  - url status: None -> 200
+- **Plugin readme.txt standard and validator**
+  - url status: None -> 200
+- **Support forum guidelines and user guide**
+  - url status: None -> 200
+- **Theme Directory getting started and commercial themes info**
+  - url status: None -> 200
+- **Theme review requirements**
+  - url status: None -> 200
+- **translate.wordpress.org glossaries and locale style guides**
+  - url status: None -> 200
+- **WordPress Foundation trademark policy**
+  - url status: None -> 200
+- **About WordPress (overview, features, domains, logos, etiquette)**
+  - url status: None -> 200
+- **Accessibility statement**
+  - url status: None -> 200
+- **Blocks**
+  - url status: None -> 200
+- **Download, beta/nightly and source pages**
+  - url status: None -> 200
+- **Education, Campus Connect and WordPress Credits**
+  - url status: None -> 200
+- **Enterprise**
+  - url status: None -> 200
+- **Gutenberg project page**
+  - url status: None -> 200
+- **History**
+  - url status: None -> 200
+- **Hosting recommendations**
+  - url status: None -> 200
+- **License (GPLv2)**
+  - url status: None -> 200
+- **Milestones: The Story of WordPress (book)**
+  - url status: None -> 200
+- **Mobile apps**
+  - url status: None -> 200
+- **Philosophy**
+  - url status: None -> 200
+- **Playground landing and app**
+  - url status: None -> 200
+- **Privacy policy and data requests**
+  - url status: None -> 200
+- **Requirements**
+  - url status: None -> 200
+- **Roadmap**
+  - url status: None -> 200
+- **Security**
+  - url status: None -> 200
+- **Showcase**
+  - url status: None -> 200
+- **Stats**
+  - url status: None -> 200
+- **WordCamp Central and WordCamp sites**
+  - url status: None -> 200
+- **WordPress News blog**
+  - url status: None -> 200
+- **WP-CLI landing page**
+  - url status: None -> 200
+- **Core Trac wiki**
+  - url status: None -> 403
+- **developer-plugins-handbook (unimported GitHub mirror)**
+  - url status: None -> 200
+- **documentation-end-user (2023 HelpHub-to-GitHub repo)**
+  - url status: None -> 200
+- **HelpHub plugin repo (2016)**
+  - url status: None -> 200
+- **Legacy lesson-plan import (wptrainingteam.github.io)**
+  - url status: None -> 200
+- **Locale codices**
+  - url status: None -> 403
+- **Meta Trac wiki**
+  - url status: None -> 403
+- **Playground Docusaurus site (translations)**
+  - url status: None -> 200
+- **WordPress Codex**
+  - url status: None -> 403
+- **wordpress.org/docs/ (redirect to the Codex)**
+  - url status: None -> 403
+- **wp-cli.org (retired WP-CLI site)**
+  - url status: None -> 200
+- **api.wordpress.org endpoints**
+  - url status: None -> 200
+- **Jetpack sitemaps and robots.txt**
+  - url status: None -> 200
+- **llms.txt**
+  - url status: None -> 200
+- **Markdown output (?output_format=md / Accept: text/markdown)**
+  - url status: None -> 200
+- **WordPress.org MCP server (wporg-abilities)**
+  - url status: None -> 401
+- **WP REST API on documentation sites**
+  - url status: None -> 200
+- **WordPress.org meta SVN (wporg-markdown, handbook plugin, support-helphub, wporg-cli, wporg-abilities)**
+  - url status: None -> 200
+- **WordPress/Advanced-administration-handbook**
+  - url status: None -> 200
+- **WordPress/Documentation-Issue-Tracker**
+  - url status: None -> 200
+- **WordPress/gutenberg docs/**
+  - url status: None -> 200
+- **WordPress/Learn**
+  - url status: None -> 200
+- **WordPress/phpdoc-parser**
+  - url status: None -> 200
+- **WordPress/secure-custom-fields docs/**
+  - url status: None -> 200
+- **WordPress/wordpress-develop (inline docs)**
+  - url status: None -> 200
+- **WordPress/wordpress-playground packages/docs**
+  - url status: None -> 200
+- **WordPress/wpcs-docs**
+  - url status: None -> 200
+- **WordPress/wporg-developer**
+  - url status: None -> 200
+- **WordPress/wporg-documentation-2022**
+  - url status: None -> 200
+- **WordPress/wporg-mu-plugins**
+  - url status: None -> 200
+- **WP-API/docs**
+  - url status: None -> 200
+- **wp-cli/handbook and wp-cli command repos**
+  - url status: None -> 200
+
+Rosetta locale sites:
+
+- af (af): inactive, 15 requests  home.pages 44 -> 41; translation.contributors 15 -> 16
+- am (am): inactive, 12 requests  home.pages 45 -> 40
+- ar (ar): active, 15 requests  home.pages 41 -> 40; translation.contributors 191 -> 220
+- arg (arg): inactive, 11 requests  home.pages 45 -> 46
+- arq (arq): inactive, 12 requests  home.posts 1 -> 0; home.pages 42 -> 40; translation.contributors 1 -> 2
+- ary (ary): inactive, 14 requests  home.pages 44 -> 40
+- as (as): inactive, 12 requests  home.pages 46 -> 41; translation.contributors 8 -> 9
+- ast (ast): inactive, 12 requests  home.pages 39 -> 40; translation.contributors 9 -> 13
+- az (az): inactive, 14 requests  home.pages 43 -> 40; translation.contributors 5 -> 6
+- az-tr (az_TR): inactive, 12 requests  home.posts 2 -> 1; home.pages 45 -> 41; translation.contributors 0 -> 1
+- azb (azb): inactive, 13 requests  home.pages 45 -> 41
+- bal (bal): inactive, 11 requests  home.pages 45 -> 46; translation.contributors 0 -> 2
+- bcc (bcc): inactive, 12 requests  home.pages 45 -> 41; translation.contributors 5 -> 11
+- bel (bel): inactive, 12 requests  home.pages 45 -> 42; translation.contributors 24 -> 29
+- bg (bg_BG): active, 15 requests  home.pages 49 -> 46; translation.contributors 83 -> 80
+- bho (bho): inactive, 11 requests  home.pages 45 -> 46; translation.contributors 5 -> 7
+- bn (bn_BD): active, 17 requests  home.posts 4 -> 5; home.pages 46 -> 41; translation.contributors 384 -> 271
+- bn-in (bn_IN): inactive, 13 requests  home.pages 41 -> 42; translation.contributors 33 -> 37
+- bo (bo): inactive, 13 requests  home.pages 43 -> 42
+- br (pt_BR): active, 17 requests  home.posts 394 -> 408; home.pages 44 -> 41; team.posts 342 -> 362; translation.contributors 340 -> 366
+- bre (bre): inactive, 12 requests  home.posts 1 -> 0; home.pages 45 -> 40; translation.contributors 2 -> 3
+- brx (brx): inactive, 11 requests  home.pages 46 -> 47
+- bs (bs_BA): inactive, 13 requests  home.pages 48 -> 44; translation.contributors 11 -> 13
+- ca (ca): active, 15 requests  home.posts 90 -> 91; home.pages 47 -> 43; translation.contributors 83 -> 99
+- ca-valencia (ca_valencia): inactive, 13 requests  home.pages 45 -> 46; translation.contributors 4 -> 6
+- ceb (ceb): inactive, 12 requests  home.posts 1 -> 0; home.pages 45 -> 40
+- cl (es_CL): inactive, 13 requests  home.pages 44 -> 40; translation.contributors 183 -> 241
+- cn (zh_CN): active, 17 requests  home.posts 99 -> 125; home.pages 44 -> 43; team.posts 25 -> 31; translation.contributors 129 -> 152
+- co (co): inactive, 12 requests  home.pages 45 -> 40; translation.contributors 2 -> 3
+- cor (cor): inactive, 13 requests  home.pages 45 -> 46
+- cs (cs_CZ): inactive, 14 requests  home.pages 46 -> 44; translation.contributors 817 -> 850; status active -> inactive
+- cy (cy): inactive, 13 requests  home.pages 48 -> 45; translation.contributors 5 -> 6
+- da (da_DK): active, 15 requests  home.pages 48 -> 44; translation.contributors 239 -> 249
+- de (de_DE): active, 15 requests  home.posts 78 -> 82; home.pages 49 -> 48; translation.contributors 1613 -> 1659
+- de-at (de_AT): inactive, 13 requests  home.pages 46 -> 45; translation.contributors 35 -> 45
+- de-ch (de_CH): active, 13 requests  home.posts 19 -> 20; home.pages 45 -> 42; translation.contributors 50 -> 70
+- de_CH_informal (de_CH_informal): error, 4 requests  translation.contributors 50 -> 61
+- de_DE_formal (de_DE_formal): error, 4 requests  translation.contributors 420 -> 454
+- dsb (dsb): inactive, 13 requests  home.pages 45 -> 46; translation.contributors 0 -> 1
+- dv (dv): inactive, 11 requests  home.pages 44 -> 40
+- dzo (dzo): inactive, 12 requests  home.posts 1 -> 0; home.pages 44 -> 40
+- el (el): active, 15 requests  home.pages 47 -> 43; translation.contributors 169 -> 166
+- emoji (art_xemoji): inactive, 12 requests  home.pages 43 -> 40; translation.contributors 11 -> 13
+- en-au (en_AU): inactive, 13 requests  home.pages 47 -> 45; translation.contributors 126 -> 135
+- en-ca (en_CA): inactive, 13 requests  home.pages 42 -> 40; translation.contributors 67 -> 79
+- en-gb (en_GB): inactive, 13 requests  home.pages 50 -> 47; translation.contributors 398 -> 462
+- en-nz (en_NZ): inactive, 13 requests  home.pages 42 -> 41; translation.contributors 55 -> 60
+- en-za (en_ZA): inactive, 13 requests  home.pages 44 -> 41
+- eo (eo): inactive, 15 requests  home.pages 47 -> 43; translation.contributors 7 -> 8
+- es (es_ES): active, 17 requests  home.posts 498 -> 507; home.pages 81 -> 78; translation.contributors 1948 -> 2569
+- es-ar (es_AR): inactive, 16 requests  home.pages 45 -> 41; translation.contributors 63 -> 83
+- es-co (es_CO): inactive, 11 requests  home.pages 52 -> 48; translation.contributors 119 -> 166
+- es-cr (es_CR): inactive, 13 requests  home.pages 42 -> 41; translation.contributors 204 -> 361
+- es-do (es_DO): inactive, 13 requests  home.pages 45 -> 46; translation.contributors 9 -> 11
+- es-ec (es_EC): inactive, 13 requests  home.pages 45 -> 46; translation.contributors 37 -> 36
+- es-gt (es_GT): inactive, 13 requests  home.pages 44 -> 42; translation.contributors 16 -> 19
+- es-hn (es_HN): inactive, 13 requests  home.pages 49 -> 50; translation.contributors 10 -> 12
+- es-mx (es_MX): inactive, 16 requests  home.pages 45 -> 43; translation.contributors 246 -> 331
+- es-pr (es_PR): inactive, 11 requests  home.posts 1 -> 0; home.pages 43 -> 40; translation.contributors 10 -> 13
+- es-uy (es_UY): inactive, 13 requests  home.pages 45 -> 46; translation.contributors 11 -> 13
+- et (et): inactive, 12 requests  home.pages 45 -> 41; translation.contributors 20 -> 21
+- eu (eu): inactive, 14 requests  home.pages 46 -> 42; translation.contributors 34 -> 41
+- ewe (ewe): inactive, 11 requests  home.pages 39 -> 40
+- fa (fa_IR): active, 15 requests  home.pages 41 -> 40; translation.contributors 407 -> 431
+- fa-af (fa_AF): inactive, 11 requests  home.pages 44 -> 40
+- fao (fo): inactive, 11 requests  home.posts 1 -> 0; home.pages 43 -> 40; translation.contributors 7 -> 10
+- fi (fi): active, 15 requests  home.pages 51 -> 47; translation.contributors 101 -> 126
+- fon (fon): inactive, 13 requests  home.pages 45 -> 46
+- fr (fr_FR): active, 16 requests  home.posts 88 -> 91; home.pages 50 -> 46; team.posts 303 -> 304; translation.contributors 763 -> 783
+- fr-be (fr_BE): inactive, 13 requests  home.pages 48 -> 45; translation.contributors 22 -> 23
+- fr-ca (fr_CA): inactive, 13 requests  home.pages 42 -> 41; translation.contributors 57 -> 69
+- frp (frp): inactive, 12 requests  home.posts 1 -> 0; home.pages 45 -> 40
+- fuc (fuc): inactive, 11 requests  home.posts 1 -> 0; home.pages 45 -> 40
+- fur (fur): inactive, 11 requests  home.pages 45 -> 41
+- fy (fy): active, 11 requests  home.pages 45 -> 42
+- ga (ga): inactive, 11 requests  home.pages 43 -> 41; translation.contributors 2 -> 3
+- gax (gax): inactive, 13 requests  home.pages 45 -> 46
+- gd (gd): inactive, 13 requests  home.pages 43 -> 41; translation.contributors 1 -> 2
+- gl (gl_ES): inactive, 13 requests  home.pages 50 -> 47; translation.contributors 83 -> 108; status active -> inactive
+- gu (gu): inactive, 15 requests  home.pages 45 -> 42; translation.contributors 299 -> 291
+- hat (hat): inactive, 11 requests  home.posts 1 -> 0; home.pages 42 -> 40; translation.contributors 0 -> 1
+- hau (hau): inactive, 13 requests  home.posts 1 -> 0; home.pages 43 -> 40; translation.contributors 0 -> 1
+- haz (haz): inactive, 11 requests  home.pages 45 -> 40
+- he (he_IL): active, 15 requests  home.pages 46 -> 44; translation.contributors 72 -> 76
+- hi (hi_IN): active, 15 requests  home.pages 41 -> 40; team.posts 1 -> 3; team.handbook_pages 1 -> 2; translation.contributors 173 -> 374; status inactive -> active
+- hr (hr): active, 15 requests  home.pages 47 -> 42; translation.contributors 150 -> 174
+- hsb (hsb): inactive, 13 requests  home.pages 40 -> 41; translation.contributors 0 -> 1
+- hu (hu_HU): inactive, 13 requests  home.pages 50 -> 47; translation.contributors 172 -> 250
+- hy (hy): inactive, 14 requests  home.pages 42 -> 41; translation.contributors 10 -> 11
+- ibo (ibo): inactive, 11 requests  home.pages 45 -> 46; translation.contributors 0 -> 1
+- id (id_ID): active, 15 requests  home.pages 42 -> 40; translation.contributors 75 -> 101
+- ido (ido): inactive, 11 requests  home.pages 44 -> 40; translation.contributors 0 -> 1
+- is (is_IS): inactive, 13 requests  home.pages 45 -> 41
+- it (it_IT): active, 17 requests  home.posts 538 -> 541; home.pages 51 -> 47; translation.contributors 1012 -> 1071
+- ja (ja): active, 17 requests  home.posts 645 -> 658; home.pages 76 -> 75; team.posts 154 -> 158; translation.contributors 935 -> 1092
+- jv (jv_ID): inactive, 11 requests  home.pages 44 -> 40; translation.contributors 2 -> 3
+- ka (ka_GE): inactive, 15 requests  home.pages 46 -> 43; translation.contributors 3 -> 5
+- kaa (kaa): inactive, 13 requests  home.pages 45 -> 46
+- kab (kab): inactive, 11 requests  home.posts 1 -> 0; home.pages 46 -> 41
+- kal (kal): inactive, 11 requests  home.posts 1 -> 0; home.pages 43 -> 40
+- kin (kin): inactive, 11 requests  home.pages 43 -> 40; translation.contributors 9 -> 10
+- kir (kir): inactive, 11 requests  home.pages 42 -> 41; translation.contributors 3 -> 4
+- kk (kk): inactive, 13 requests  home.pages 43 -> 41; translation.contributors 10 -> 9
+- km (km): inactive, 13 requests  home.pages 44 -> 40; translation.contributors 3 -> 4
+- kmr (kmr): active, 11 requests  home.posts 10 -> 13; home.pages 43 -> 42; translation.contributors 11 -> 31; status inactive -> active
+- kn (kn): inactive, 11 requests  home.pages 43 -> 40; translation.contributors 26 -> 35
+- ko (ko_KR): active, 17 requests  home.pages 45 -> 41; translation.contributors 134 -> 97
+- ku (ckb): active, 11 requests  home.posts 0 -> 1; home.pages 41 -> 40; translation.contributors 13 -> 14; status inactive -> active
+- li (li): inactive, 11 requests  home.posts 1 -> 0; home.pages 44 -> 40
+- lij (lij): inactive, 13 requests  home.pages 46 -> 47
+- lin (lin): inactive, 11 requests  home.posts 1 -> 0; home.pages 45 -> 40
+- lmo (lmo): inactive, 13 requests  home.pages 39 -> 40
+- lo (lo): inactive, 11 requests  home.pages 44 -> 41; translation.contributors 23 -> 24
+- lt (lt_LT): inactive, 13 requests  home.pages 43 -> 42; translation.contributors 18 -> 22
+- ltz (lb_LU): inactive, 11 requests  home.pages 45 -> 40; translation.contributors 3 -> 7
+- lug (lug): inactive, 13 requests  home.pages 39 -> 40
+- lv (lv): inactive, 13 requests  home.pages 43 -> 40; translation.contributors 37 -> 36
+- mai (mai): inactive, 13 requests  home.pages 45 -> 46; translation.contributors 0 -> 1
+- me (me_ME): inactive, 11 requests  home.pages 43 -> 40; translation.contributors 2 -> 4
+- mfe (mfe): inactive, 13 requests  home.pages 39 -> 40
+- mg (mg_MG): inactive, 13 requests  home.pages 44 -> 42; translation.contributors 10 -> 11
+- mk (mk_MK): inactive, 13 requests  home.pages 44 -> 40; translation.contributors 17 -> 18
+- ml (ml_IN): inactive, 11 requests  home.posts 1 -> 0; home.pages 44 -> 40; translation.contributors 110 -> 109
+- mlt (mlt): inactive, 11 requests  home.pages 42 -> 40; translation.contributors 6 -> 4
+- mn (mn): inactive, 11 requests  home.pages 45 -> 40; translation.contributors 9 -> 12
+- mr (mr): active, 15 requests  home.posts 10 -> 11; home.pages 44 -> 41; translation.contributors 66 -> 69
+- mri (mri): inactive, 11 requests  home.pages 46 -> 41
+- ms (ms_MY): inactive, 13 requests  home.pages 43 -> 40; translation.contributors 20 -> 21
+- mya (my_MM): active, 13 requests  home.pages 44 -> 40; translation.contributors 7 -> 8
+- nb (nb_NO): inactive, 13 requests  home.pages 48 -> 44; translation.contributors 104 -> 107
+- ne (ne_NP): active, 13 requests  home.pages 44 -> 41; translation.contributors 75 -> 76
+- nl (nl_NL): active, 17 requests  translation.contributors 1171 -> 1532
+- nl-be (nl_BE): inactive, 13 requests  home.pages 45 -> 44; translation.contributors 147 -> 184
+- nl_NL_formal (nl_NL_formal): error, 4 requests  translation.contributors 131 -> 159
+- nn (nn_NO): inactive, 13 requests  home.pages 45 -> 42; translation.contributors 13 -> 14
+- nqo (nqo): inactive, 11 requests  home.pages 45 -> 46
+- oci (oci): inactive, 13 requests  home.pages 45 -> 40; translation.contributors 3 -> 4
+- ory (ory): inactive, 11 requests  home.posts 1 -> 0; home.pages 45 -> 40; translation.contributors 13 -> 14
+- os (os): inactive, 11 requests  home.pages 45 -> 40
+- pan (pa_IN): inactive, 11 requests  home.pages 45 -> 40
+- pap-aw (pap_AW): inactive, 13 requests  home.pages 45 -> 46
+- pap-cw (pap_CW): inactive, 13 requests  home.pages 39 -> 40
+- pcd (pcd): inactive, 13 requests  home.pages 45 -> 46
+- pcm (pcm): inactive, 13 requests  home.pages 45 -> 46; translation.contributors 1 -> 2
+- pe (es_PE): active, 13 requests  home.pages 45 -> 42; translation.contributors 14 -> 16
+- pirate (art_xpirate): inactive, 11 requests  home.pages 40 -> 41; translation.contributors 0 -> 1
+- pl (pl_PL): active, 15 requests  home.posts 88 -> 90; home.pages 47 -> 43; team.posts 25 -> 26; team.handbook_pages 1 -> 2; translation.contributors 424 -> 458
+- ps (ps): inactive, 11 requests  home.pages 43 -> 40; translation.contributors 4 -> 3
+- pt (pt_PT): active, 15 requests  home.pages 49 -> 45; translation.contributors 96 -> 95
+- pt-ao (pt_AO): inactive, 17 requests  home.pages 50 -> 51; translation.contributors 3 -> 4
+- pt_PT_ao90 (pt_PT_ao90): error, 4 requests  translation.contributors 6 -> 7
+- rhg (rhg): inactive, 11 requests  home.pages 45 -> 41
+- ro (ro_RO): active, 15 requests  home.pages 44 -> 42; translation.contributors 272 -> 297
+- roh (roh): inactive, 11 requests  home.pages 44 -> 41; translation.contributors 0 -> 1
+- ru (ru_RU): active, 17 requests  home.pages 46 -> 43; support.helphub_articles 48 -> 49; team.posts 34 -> 35; team.handbook_pages 3 -> 4; translation.contributors 1041 -> 1084
+- sa (sa_IN): inactive, 11 requests  home.posts 1 -> 0; home.pages 45 -> 40
+- sah (sah): inactive, 11 requests  home.pages 45 -> 40
+- scn (scn): inactive, 11 requests  home.pages 42 -> 40
+- si (si_LK): inactive, 11 requests  home.pages 44 -> 40
+- sk (sk_SK): active, 15 requests  home.pages 46 -> 43; translation.contributors 130 -> 122
+- skr (skr): inactive, 13 requests  home.pages 39 -> 40; translation.contributors 3 -> 4
+- sl (sl_SI): inactive, 13 requests  home.pages 43 -> 42; translation.contributors 26 -> 25
+- sna (sna): inactive, 11 requests  home.pages 42 -> 40
+- snd (snd): inactive, 17 requests  home.pages 45 -> 40; translation.contributors 1 -> 2
+- so (so_SO): inactive, 11 requests  home.pages 46 -> 43; translation.contributors 3 -> 5
+- sq (sq): inactive, 14 requests  home.pages 44 -> 40; translation.contributors 17 -> 18
+- sq-xk (sq_XK): inactive, 11 requests  translation.contributors 0 -> 1
+- sr (sr_RS): inactive, 17 requests  home.pages 51 -> 47; translation.contributors 377 -> 408
+- srd (srd): inactive, 11 requests  home.pages 44 -> 40
+- ssw (ssw): inactive, 11 requests  home.pages 39 -> 40
+- su (su_ID): inactive, 11 requests  home.pages 48 -> 44; translation.contributors 1 -> 2
+- sv (sv_SE): active, 15 requests  home.pages 44 -> 41; team.posts 115 -> 121; translation.contributors 289 -> 371
+- sw (sw): inactive, 14 requests  home.pages 44 -> 40; translation.contributors 26 -> 19
+- syr (syr): inactive, 11 requests  home.pages 42 -> 40
+- szl (szl): inactive, 13 requests  home.posts 1 -> 0; home.pages 45 -> 41
+- ta (ta_IN): inactive, 11 requests  home.posts 1 -> 0; home.pages 45 -> 42; translation.contributors 21 -> 22
+- ta-lk (ta_LK): inactive, 11 requests  home.pages 44 -> 40; translation.contributors 5 -> 6
+- tah (tah): inactive, 11 requests  home.pages 42 -> 40
+- te (te): inactive, 13 requests  home.posts 1 -> 0; home.pages 41 -> 40; translation.contributors 4 -> 6
+- tg (tg): inactive, 11 requests  home.posts 1 -> 0; home.pages 45 -> 40; translation.contributors 26 -> 27
+- th (th): inactive, 15 requests  home.pages 44 -> 43; translation.contributors 22 -> 14
+- tir (tir): inactive, 11 requests  home.pages 42 -> 40
+- tl (tl): inactive, 15 requests  home.pages 46 -> 43; translation.contributors 27 -> 29
+- tr (tr_TR): inactive, 13 requests  home.pages 44 -> 40; translation.contributors 1514 -> 1813
+- tt (tt_RU): inactive, 11 requests  home.posts 1 -> 0; home.pages 45 -> 40; translation.contributors 1 -> 2
+- tuk (tuk): inactive, 11 requests  home.posts 1 -> 0; home.pages 45 -> 40; translation.contributors 1 -> 2
+- tw (zh_TW): active, 15 requests  home.pages 42 -> 41; translation.contributors 40 -> 48
+- twd (twd): inactive, 11 requests  home.posts 1 -> 0; home.pages 45 -> 40
+- tzm (tzm): inactive, 11 requests  home.posts 1 -> 0; home.pages 45 -> 40
+- ug (ug_CN): active, 13 requests  home.pages 44 -> 40; translation.contributors 3 -> 4
+- uk (uk): active, 15 requests  home.posts 16 -> 17; home.pages 44 -> 41; translation.contributors 195 -> 230
+- ur (ur): inactive, 15 requests  home.pages 45 -> 41; translation.contributors 70 -> 68
+- uz (uz_UZ): inactive, 13 requests  home.pages 47 -> 44; translation.contributors 8 -> 10
+- ve (es_VE): inactive, 16 requests  home.pages 52 -> 49; translation.contributors 31 -> 37
+- vec (vec): inactive, 13 requests  home.pages 46 -> 47
+- vi (vi): active, 17 requests  home.pages 51 -> 48; translation.contributors 83 -> 93
+- wol (wol): inactive, 13 requests  home.pages 45 -> 46
+- xho (xho): inactive, 13 requests  home.pages 43 -> 40; translation.contributors 0 -> 1
+- yor (yor): active, 15 requests  home.posts 0 -> 1; home.pages 45 -> 40; translation.contributors 3 -> 6; status inactive -> active
+- zgh (zgh): inactive, 13 requests  home.pages 45 -> 46
+- zh-hk (zh_HK): inactive, 14 requests  home.pages 44 -> 41; translation.contributors 13 -> 15
+- zh-sg (zh_SG): inactive, 11 requests  home.pages 39 -> 40; translation.contributors 3 -> 4
+- zul (zul): inactive, 11 requests  home.pages 39 -> 40; translation.contributors 0 -> 1
+
 Newest first. The weekly probe adds an entry when measurements change; people and agents add one when rows are
 added, removed, or change status, source of truth or import mechanism.
 
